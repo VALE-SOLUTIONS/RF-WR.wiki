@@ -1,0 +1,1 @@
+RF-WR is experimental and receive-only. GPL-3.0-only; see the [README](https://github.com/VALE-SOLUTIONS/RF-WR#attribution-and-license) for attribution (FPV Scout, ESPsoup, ESPARGOS ESP-SDR, C5VRX by Twotoz).
