@@ -13,7 +13,9 @@ RF-WR runs the [FPV Scout](https://github.com/VALE-SOLUTIONS/FPV-Scout) all-sign
 | RC | ELRS and DJI-like 2.4 GHz control links | LoRa chirps and hop patterns |
 | Remote ID | Drone Remote ID | Wi-Fi beacon, Wi-Fi NAN and Bluetooth LE broadcasts, decoded |
 
-A full pass takes about **8 seconds**. A new transmitter usually shows within one pass, and clears once its type has been scanned again without it.
+A pass covers analog, digital and RC in about **4 seconds**. Remote ID needs a 4-second listening window, so it's included only in **every 4th pass**, which takes about 8 seconds. Remote ID reports are kept for 30 s, so a sighting doesn't drop out between those windows. A new video or RC signal usually shows within one pass, and clears once its type has been scanned again without it.
+
+> The faster pass pattern is new (December 2026) and not yet timed on hardware. Each pass prints `RWR PASS <n> <ms> ms` on USB, so you can check it yourself.
 
 ## Your own quad
 
@@ -38,7 +40,7 @@ When the analog scanner locks a channel, the C5 takes one capture at a fixed rec
 - **Not dBm, not distance.** The strength number is relative to the noise floor and to your antenna.
 - **Your own channel is blind.** Another pilot within ±30 MHz of your channel is hidden. They'd show in your goggles as breakup rather than on the OSD.
 - **Zeroing trusts what it hears.** Anything transmitting during the 10 seconds is treated as yours. Another pilot's ELRS is hidden once your own ELRS is learned, because ELRS hops across the band.
-- **One radio.** Scanning takes turns, so short bursts between visits can be missed.
+- **One radio.** Scanning takes turns, so short bursts between visits can be missed, and Remote ID is only listened for on every 4th pass.
 - **Not flight-tested yet.** Your VTX at full power in the air may desensitise the C5 more than on the bench. Keep the antennas apart.
 
 ## Credits

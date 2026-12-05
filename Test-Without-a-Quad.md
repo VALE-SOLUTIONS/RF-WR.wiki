@@ -2,7 +2,10 @@
 
 ## The OSD simulator
 
-Download [`tools/analog-osd-simulator.html`](https://github.com/VALE-SOLUTIONS/RF-WR/blob/main/tools/analog-osd-simulator.html) (choose **Download raw file**) and open it in **Chrome or Edge**. It runs offline.
+Open it in **Chrome or Edge**:
+
+- hosted: **https://vale-solutions.github.io/RF-WR/osd.html** (live once GitHub Pages is enabled), or
+- offline: download [`tools/analog-osd-simulator.html`](https://github.com/VALE-SOLUTIONS/RF-WR/blob/main/tools/analog-osd-simulator.html) (choose **Download raw file**) and open it.
 
 - **Version 3 · RFWR block (firmware)** is exactly what the flashed firmware draws, in the same place, next to the horizon bars. The other versions are earlier layouts and design ideas.
 - **Try a situation:** clear band, analog video, digital video, RC + Remote ID, everything at once.
@@ -23,11 +26,16 @@ This is the quickest way to check detection on the bench: switch a VTX on and of
 
 > The simulator draws an approximation of the analog OSD font. Your goggles show Betaflight's real font.
 
+## The cockpit HUD
+
+RF-WR also has an F/A-18-style browser HUD with a scope and contact list: **https://vale-solutions.github.io/RF-WR/hud.html** (once Pages is enabled), or download [`dist/RF-WR.html`](https://github.com/VALE-SOLUTIONS/RF-WR/blob/main/dist/RF-WR.html). It's a simulator and design study, and runs offline.
+
 ## Bench checks with a serial terminal
 
 | Send | Expect |
 |---|---|
 | `SCOUT?` | `ready=1 mode=ALL … errors=0`, with `passes` going up |
+| (nothing; just watch) | `RWR PASS <n> <ms> ms` once per pass: about 4000 ms, every 4th about 8000 ms |
 | `RWR OWN?` | Your own channel, e.g. `using=5880 …` |
 | `RWR ZERO?` | `done` and the learned spots |
 

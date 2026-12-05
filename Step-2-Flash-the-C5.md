@@ -1,5 +1,22 @@
 # Step 2: Flash the C5
 
+There are two ways: the **web flasher** (no tools to install) or **building it yourself**.
+
+## Option A: web flasher (easiest)
+
+The flasher is one web page that already holds the firmware for both boards. It works offline in **Chrome or Edge** on a desktop.
+
+1. Open the flasher:
+   - hosted: **https://vale-solutions.github.io/RF-WR/flasher/** (live once GitHub Pages is enabled for the repo), or
+   - offline: download `rfwr-flasher.html` from the latest [release](https://github.com/VALE-SOLUTIONS/RF-WR/releases) and open it. Releases are made from `v*` tags; until the first one, the same files are in the **rfwr-firmware** artifact of the latest [CI run](https://github.com/VALE-SOLUTIONS/RF-WR/actions) (sign-in needed).
+2. Pick your **board** (NiceMCU C5 Mini or XIAO ESP32-C5).
+3. Plug the C5 in and put it in **download mode** (see 2.4 below: hold BOOT, tap RST, release BOOT).
+4. Press **Flash** and pick the C5's port. Wait until it says it's done, then tap **RST**.
+
+> The web flasher is new: the firmware it carries builds in CI, but flashing a board with it hasn't been tried on hardware yet. If it fails, use Option B.
+
+## Option B: build it yourself
+
 You build the firmware once on your PC and then copy it onto the C5 over USB.
 
 ## 2.1 Install the tools (first time only)
@@ -59,7 +76,7 @@ Replace `COM37` with your port. Each part ends with `Hash of data verified`. The
 
 ## 2.6 Check it runs (optional)
 
-Open a serial terminal on the same port at **115200** and type `SCOUT?` followed by Enter. A reply like this means the scanner is running:
+Open a serial terminal on the same port at **115200** and type `SCOUT?` followed by Enter. A reply like this means the scanner is running. It also prints one line per finished pass, e.g. `RWR PASS 12 4031 ms`:
 
 ```
 FPV_SCOUT 1.19.0 ready=1 mode=ALL phase=CONTROL ... passes=5 errors=0

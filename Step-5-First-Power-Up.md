@@ -25,7 +25,7 @@ Zeroing records everything it hears during those 10 seconds and hides it afterwa
 
 ## Check it works
 
-Switch on a **second** VTX on a different channel, at least 50 MHz from yours. Within one scan pass (about 8 seconds) you should see:
+Switch on a **second** VTX on a different channel, at least 50 MHz from yours. Within a scan pass or two (passes take about 4 seconds) you should see:
 
 ```
 RFWR ON

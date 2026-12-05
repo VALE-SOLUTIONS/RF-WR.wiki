@@ -17,7 +17,7 @@ The C5 is wired to one spare UART on your flight controller. It sends four short
 | Step | Page | Time |
 |---|---|---|
 | 1 | [What you need](Step-1-What-You-Need) | – |
-| 2 | [Flash the C5](Step-2-Flash-the-C5) | 20 min the first time |
+| 2 | [Flash the C5](Step-2-Flash-the-C5) | 2 min with the web flasher, 20 min building it yourself |
 | 3 | [Wire it up](Step-3-Wire-It-Up) | 10 min |
 | 4 | [Set up Betaflight](Step-4-Set-Up-Betaflight) | 5 min |
 | 5 | [First power-up and zeroing](Step-5-First-Power-Up) | 1 min |

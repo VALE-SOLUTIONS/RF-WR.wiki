@@ -20,7 +20,8 @@
 |---|---|
 | The C5 doesn't appear in Device Manager | Use a USB **data** cable, plug straight into the PC, push the connector fully in |
 | `Access is denied` on a COM port | Close what holds it: Betaflight Configurator, a serial terminal, RGB/lighting software |
-| `Write timeout` when flashing | The C5 is running: put it in [download mode](Step-2-Flash-the-C5#24-put-it-in-download-mode) |
+| `Write timeout` when flashing, or the web flasher can't connect | The C5 is running: put it in [download mode](Step-2-Flash-the-C5#24-put-it-in-download-mode) |
+| The web flasher says the browser has no Web Serial | Use Chrome or Edge on a desktop. Firefox, Safari and phones can't flash |
 | The C5 stops answering after opening a terminal | The terminal pulsed DTR/RTS and the C5 dropped into download mode: run the flash command again, or unplug it and plug it back in |
 | `osd-place.ps1`: `Unexpected OSD layout` | Your Betaflight build has fewer than 89 OSD elements (older than 4.5): update Betaflight |
 | The flight controller won't connect over USB with the C5 wired | Disconnect the C5's 5 V wire while the FC is on USB |
