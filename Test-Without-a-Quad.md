@@ -26,10 +26,6 @@ This is the quickest way to check detection on the bench: switch a VTX on and of
 
 > The simulator draws an approximation of the analog OSD font. Your goggles show Betaflight's real font.
 
-## The cockpit HUD
-
-RF-WR also has an F/A-18-style browser HUD with a scope and contact list: **https://vale-solutions.github.io/RF-WR/hud.html** (once Pages is enabled), or download [`dist/RF-WR.html`](https://github.com/VALE-SOLUTIONS/RF-WR/blob/main/dist/RF-WR.html). It's a simulator and design study, and runs offline.
-
 ## Bench checks with a serial terminal
 
 | Send | Expect |
