@@ -6,7 +6,7 @@
 
 The C5 talks on its **TX** pin and listens on its **RX** pin. Your flight controller does the same, so the wires cross over.
 
-![NiceMCU ESP32-C5 Mini to flight controller](images/wiring-c5-mini.svg)
+![Flight controller to XIAO ESP32-C5 or NiceMCU ESP32-C5 Mini](images/wiring-fc-xiao-nicemcu.svg)
 
 | C5 Mini header | XIAO ESP32-C5 | Flight controller |
 |---|---|---|
