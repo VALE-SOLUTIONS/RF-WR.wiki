@@ -12,6 +12,10 @@
 
 The C5 is wired to one spare UART on your flight controller. It sends four short text lines over MSP, and Betaflight draws them like any other OSD item. The flight controller also tells the C5 which channel your own VTX is on, so you are never warned about yourself.
 
+## In the field
+
+![RF-WR in the field: what it hears around your quad, and the routine for every flight](images/in-the-field.svg)
+
 ## Set it up step by step
 
 | Step | Page | Time |
